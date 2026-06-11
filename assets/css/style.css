@@ -927,6 +927,40 @@ textarea.form-control { resize: vertical; min-height: 100px; }
 }
 .mobile-menu__link:hover { color: var(--clr-cyan); }
 
+/* ===== HERO с фоном-фото ===== */
+.hero--bg {
+  position: relative;
+  background-image: url('../assets/trainer.jpg');
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  grid-template-columns: 1fr;   /* убираем двухколоночность */
+  max-width: 100%;
+  padding-inline: 0;
+}
+
+/* тёмное затемнение поверх фото */
+.hero--bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(13, 21, 32, 0.92) 0%,
+    rgba(13, 21, 32, 0.75) 50%,
+    rgba(13, 21, 32, 0.35) 100%
+  );
+  z-index: 0;
+}
+
+/* текст поверх затемнения */
+.hero--bg .hero__content {
+  position: relative;
+  z-index: 1;
+  max-width: 640px;
+  padding: var(--space-20) var(--space-6) var(--space-20) clamp(var(--space-6), 5vw, 8rem);
+}
+
 /* =============================
    RESPONSIVE
    ============================= */
