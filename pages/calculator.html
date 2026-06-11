@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Калькулятор пловца — МолодойТренер</title>
+  <meta name="description" content="Бесплатный калькулятор пловца: темп, время, тренировочные зоны по пульсу." />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container header__inner">
+    <a href="../index.html" class="logo"><svg class="logo__icon" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M4 18c1.5-2 3-3 5-3s3.5 1.5 5 3 3.5 3 5 3 3.5-1 5-3" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M4 13c1.5-2 3-3 5-3s3.5 1.5 5 3 3.5 3 5 3 3.5-1 5-3" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".5"/><circle cx="14" cy="7" r="2.5" stroke="currentColor" stroke-width="2"/></svg><span>Молодой</span><em>Тренер</em></a>
+    <nav class="nav">
+      <ul class="nav__list" role="list">
+        <li><a href="../index.html" class="nav__link">Главная</a></li>
+        <li><a href="courses.html" class="nav__link">Курсы</a></li>
+        <li><a href="services.html" class="nav__link">Услуги</a></li>
+        <li><a href="calculator.html" class="nav__link">Калькулятор</a></li>
+        <li><a href="articles.html" class="nav__link">Блог</a></li>
+        <li><a href="about.html" class="nav__link">О тренере</a></li>
+      </ul>
+      <a href="services.html" class="btn btn--cyan">Начать обучение</a>
+    </nav>
+    <button class="hamburger" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu">
+  <button class="mobile-menu__close">✕</button>
+  <ul class="mobile-menu__list" role="list">
+    <li><a href="../index.html" class="mobile-menu__link">Главная</a></li>
+    <li><a href="courses.html" class="mobile-menu__link">Курсы</a></li>
+    <li><a href="services.html" class="mobile-menu__link">Услуги</a></li>
+    <li><a href="calculator.html" class="mobile-menu__link">Калькулятор</a></li>
+    <li><a href="articles.html" class="mobile-menu__link">Блог</a></li>
+    <li><a href="about.html" class="mobile-menu__link">О тренере</a></li>
+  </ul>
+</div>
+
+<main>
+  <section class="calc-page">
+    <div class="container">
+      <h1 class="calc-page__title"><span class="cyan">Калькулятор</span> пловца</h1>
+      <p class="calc-page__sub">Рассчитай темп, время дистанции и определи тренировочные зоны по пульсу — бесплатно.</p>
+
+      <div class="calc-grid">
+
+        <!-- Калькулятор темпа -->
+        <div class="calc-card">
+          <h2 class="calc-card__title">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            Темп (мин/100м)
+          </h2>
+          <p style="font-size:var(--text-sm);color:var(--clr-gray);margin-bottom:var(--space-5)">Введи дистанцию и итоговое время — получишь темп на 100 метров.</p>
+          <div class="form-group">
+            <label for="dist">Дистанция (метры)</label>
+            <input class="form-control" type="number" id="dist" placeholder="Например, 1000" min="1" oninput="calcPace()" />
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4)">
+            <div class="form-group">
+              <label for="tmin">Минуты</label>
+              <input class="form-control" type="number" id="tmin" placeholder="14" min="0" oninput="calcPace()" />
+            </div>
+            <div class="form-group">
+              <label for="tsec">Секунды</label>
+              <input class="form-control" type="number" id="tsec" placeholder="30" min="0" max="59" oninput="calcPace()" />
+            </div>
+          </div>
+          <div class="calc-result" id="pace-result">
+            <div class="calc-result__value">—</div>
+            <div class="calc-result__label">Введи данные выше</div>
+          </div>
+        </div>
+
+        <!-- Калькулятор времени -->
+        <div class="calc-card">
+          <h2 class="calc-card__title">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Время дистанции
+          </h2>
+          <p style="font-size:var(--text-sm);color:var(--clr-gray);margin-bottom:var(--space-5)">Введи дистанцию и желаемый темп — получишь итоговое время.</p>
+          <div class="form-group">
+            <label for="dist2">Дистанция (метры)</label>
+            <input class="form-control" type="number" id="dist2" placeholder="Например, 400" min="1" oninput="calcTime()" />
+          </div>
+          <div class="form-group">
+            <label for="pace">Темп (мин:сек на 100м)</label>
+            <input class="form-control" type="text" id="pace" placeholder="1:45" oninput="calcTime()" />
+          </div>
+          <div class="calc-result" id="time-result">
+            <div class="calc-result__value">—</div>
+            <div class="calc-result__label">Введи данные выше</div>
+          </div>
+        </div>
+
+        <!-- Пульсовые зоны -->
+        <div class="calc-card" style="grid-column: 1 / -1;">
+          <h2 class="calc-card__title">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            Тренировочные зоны по пульсу
+          </h2>
+          <p style="font-size:var(--text-sm);color:var(--clr-gray);margin-bottom:var(--space-5)">Введи свой возраст — рассчитаем 5 тренировочных зон по пульсу (формула Карвонена).</p>
+          <div class="form-group" style="max-width:280px">
+            <label for="age">Возраст</label>
+            <input class="form-control" type="number" id="age" placeholder="25" min="5" max="100" oninput="calcHR()" />
+          </div>
+          <div style="overflow-x:auto;margin-top:var(--space-4)">
+            <table class="hr-zones-table">
+              <thead>
+                <tr>
+                  <th>Зона</th>
+                  <th>Пульс (уд/мин)</th>
+                  <th>% от макс.</th>
+                </tr>
+              </thead>
+              <tbody id="hr-tbody">
+                <tr><td colspan="3" style="text-align:center;color:var(--clr-gray);padding:var(--space-6) 0">Введи возраст для расчёта</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div><div class="footer__logo"><a href="../index.html" class="logo"><svg class="logo__icon" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M4 18c1.5-2 3-3 5-3s3.5 1.5 5 3 3.5 3 5 3 3.5-1 5-3" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M4 13c1.5-2 3-3 5-3s3.5 1.5 5 3 3.5 3 5 3 3.5-1 5-3" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".5"/><circle cx="14" cy="7" r="2.5" stroke="currentColor" stroke-width="2"/></svg><span>Молодой</span><em>Тренер</em></a></div><p class="footer__desc">Профессиональное обучение плаванию онлайн.</p></div>
+      <nav><div class="footer__heading">Разделы</div><ul class="footer__list" role="list"><li><a href="../index.html">Главная</a></li><li><a href="courses.html">Курсы</a></li><li><a href="services.html">Услуги</a></li><li><a href="calculator.html">Калькулятор</a></li><li><a href="articles.html">Блог</a></li><li><a href="about.html">О тренере</a></li></ul></nav>
+      <div><div class="footer__heading">Контакты</div><div class="footer__contacts"><div class="footer__contact-item">Telegram: <a href="#">@mldoy_trener</a></div><div class="footer__contact-item">Санкт-Петербург</div></div></div>
+    </div>
+    <div class="footer__bottom">© 2026 МолодойТренер. Все права защищены.</div>
+  </div>
+</footer>
+<script src="../assets/js/script.js"></script>
+</body>
+</html>

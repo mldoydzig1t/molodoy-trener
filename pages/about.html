@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>О тренере — МолодойТренер</title>
+  <meta name="description" content="Мастер спорта России по плаванию, призёр чемпионата России. Онлайн-тренер по плаванию." />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container header__inner">
+    <a href="../index.html" class="logo"><svg class="logo__icon" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M4 18c1.5-2 3-3 5-3s3.5 1.5 5 3 3.5 3 5 3 3.5-1 5-3" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M4 13c1.5-2 3-3 5-3s3.5 1.5 5 3 3.5 3 5 3 3.5-1 5-3" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".5"/><circle cx="14" cy="7" r="2.5" stroke="currentColor" stroke-width="2"/></svg><span>Молодой</span><em>Тренер</em></a>
+    <nav class="nav">
+      <ul class="nav__list" role="list">
+        <li><a href="../index.html" class="nav__link">Главная</a></li>
+        <li><a href="courses.html" class="nav__link">Курсы</a></li>
+        <li><a href="services.html" class="nav__link">Услуги</a></li>
+        <li><a href="calculator.html" class="nav__link">Калькулятор</a></li>
+        <li><a href="articles.html" class="nav__link">Блог</a></li>
+        <li><a href="about.html" class="nav__link">О тренере</a></li>
+      </ul>
+      <a href="services.html" class="btn btn--cyan">Начать обучение</a>
+    </nav>
+    <button class="hamburger" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu">
+  <button class="mobile-menu__close">✕</button>
+  <ul class="mobile-menu__list" role="list">
+    <li><a href="../index.html" class="mobile-menu__link">Главная</a></li>
+    <li><a href="courses.html" class="mobile-menu__link">Курсы</a></li>
+    <li><a href="services.html" class="mobile-menu__link">Услуги</a></li>
+    <li><a href="calculator.html" class="mobile-menu__link">Калькулятор</a></li>
+    <li><a href="articles.html" class="mobile-menu__link">Блог</a></li>
+    <li><a href="about.html" class="mobile-menu__link">О тренере</a></li>
+  </ul>
+</div>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <div class="about-hero">
+        <div>
+          <h1 class="about-hero__title">Тренер с <span class="cyan">реальными результатами</span></h1>
+          <p class="about-hero__text">
+            Плаванием я занимаюсь более 20 лет. За это время прошёл путь от новичка до мастера спорта и призёра чемпионата России. Я знаю, как работает спортивный результат изнутри — не из книг, а из бассейна.
+          </p>
+          <p class="about-hero__text" style="margin-top:var(--space-5)">
+            Сегодня я помогаю людям любого уровня — от тех, кто боится воды, до профессиональных триатлетов — достигать своих целей в плавании. Обучение онлайн позволяет работать с учениками по всей России и за рубежом.
+          </p>
+          <div style="margin-top:var(--space-8)">
+            <a href="services.html" class="btn btn--cyan btn--lg">Записаться на занятие</a>
+          </div>
+        </div>
+        <div>
+          <div class="about-photo">
+            <svg viewBox="0 0 200 280" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:60%;opacity:0.25;color:var(--clr-cyan)" aria-hidden="true">
+              <ellipse cx="100" cy="80" rx="45" ry="50" stroke="currentColor" stroke-width="3" fill="none"/>
+              <path d="M30 280c0-50 30-90 70-90s70 40 70 90" stroke="currentColor" stroke-width="3" fill="none"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Достижения -->
+      <div style="margin-top:var(--space-16)">
+        <h2 class="section__title" style="margin-bottom:var(--space-8)">Спортивные достижения</h2>
+        <div class="achievements-grid">
+          <div class="achievement-card"><span class="achievement-card__icon">🥇</span><span class="achievement-card__text">Мастер спорта России по плаванию</span></div>
+          <div class="achievement-card"><span class="achievement-card__icon">🥈</span><span class="achievement-card__text">Призёр чемпионата России по плаванию</span></div>
+          <div class="achievement-card"><span class="achievement-card__icon">🥈</span><span class="achievement-card__text">Призёр Финала Кубка России по плаванию</span></div>
+          <div class="achievement-card"><span class="achievement-card__icon">🥈</span><span class="achievement-card__text">Призёр Первенств России по плаванию</span></div>
+          <div class="achievement-card"><span class="achievement-card__icon">🥈</span><span class="achievement-card__text">Призёр Всероссийских соревнований общества «Динамо»</span></div>
+          <div class="achievement-card"><span class="achievement-card__icon">🏆</span><span class="achievement-card__text">Неоднократный победитель чемпионатов Санкт-Петербурга</span></div>
+        </div>
+      </div>
+
+      <!-- Статистика -->
+      <div style="margin-top:var(--space-16);background:var(--clr-bg-card);border:1px solid var(--clr-border);border-radius:var(--radius-xl);padding:clamp(var(--space-8),4vw,var(--space-12))">
+        <div class="stats-bar__grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-8)">
+          <div class="stat-item"><div class="stat-item__number">200+</div><div class="stat-item__label">учеников</div></div>
+          <div class="stat-item"><div class="stat-item__number">20+</div><div class="stat-item__label">лет в спорте</div></div>
+          <div class="stat-item"><div class="stat-item__number">50+</div><div class="stat-item__label">наград и медалей</div></div>
+          <div class="stat-item"><div class="stat-item__number">6</div><div class="stat-item__label">курсов</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div><div class="footer__logo"><a href="../index.html" class="logo"><svg class="logo__icon" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M4 18c1.5-2 3-3 5-3s3.5 1.5 5 3 3.5 3 5 3 3.5-1 5-3" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M4 13c1.5-2 3-3 5-3s3.5 1.5 5 3 3.5 3 5 3 3.5-1 5-3" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".5"/><circle cx="14" cy="7" r="2.5" stroke="currentColor" stroke-width="2"/></svg><span>Молодой</span><em>Тренер</em></a></div><p class="footer__desc">Профессиональное обучение плаванию онлайн.</p></div>
+      <nav><div class="footer__heading">Разделы</div><ul class="footer__list" role="list"><li><a href="../index.html">Главная</a></li><li><a href="courses.html">Курсы</a></li><li><a href="services.html">Услуги</a></li><li><a href="calculator.html">Калькулятор</a></li><li><a href="articles.html">Блог</a></li><li><a href="about.html">О тренере</a></li></ul></nav>
+      <div><div class="footer__heading">Контакты</div><div class="footer__contacts"><div class="footer__contact-item">Instagram: <a href="#">@mldoydzigit</a></div><div class="footer__contact-item">Telegram: <a href="#">@mldoy_trener</a></div><div class="footer__contact-item">Санкт-Петербург</div></div></div>
+    </div>
+    <div class="footer__bottom">© 2026 МолодойТренер. Все права защищены.</div>
+  </div>
+</footer>
+<script src="../assets/js/script.js"></script>
+</body>
+</html>

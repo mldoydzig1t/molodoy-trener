@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Блог — МолодойТренер</title>
+  <meta name="description" content="Статьи о плавании: техника, тренировки, физиология." />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+
+<header class="header">
+  <div class="container header__inner">
+    <a href="../index.html" class="logo"><svg class="logo__icon" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M4 18c1.5-2 3-3 5-3s3.5 1.5 5 3 3.5 3 5 3 3.5-1 5-3" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M4 13c1.5-2 3-3 5-3s3.5 1.5 5 3 3.5 3 5 3 3.5-1 5-3" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".5"/><circle cx="14" cy="7" r="2.5" stroke="currentColor" stroke-width="2"/></svg><span>Молодой</span><em>Тренер</em></a>
+    <nav class="nav">
+      <ul class="nav__list" role="list">
+        <li><a href="../index.html" class="nav__link">Главная</a></li>
+        <li><a href="courses.html" class="nav__link">Курсы</a></li>
+        <li><a href="services.html" class="nav__link">Услуги</a></li>
+        <li><a href="calculator.html" class="nav__link">Калькулятор</a></li>
+        <li><a href="articles.html" class="nav__link">Блог</a></li>
+        <li><a href="about.html" class="nav__link">О тренере</a></li>
+      </ul>
+      <a href="services.html" class="btn btn--cyan">Начать обучение</a>
+    </nav>
+    <button class="hamburger" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu">
+  <button class="mobile-menu__close">✕</button>
+  <ul class="mobile-menu__list" role="list">
+    <li><a href="../index.html" class="mobile-menu__link">Главная</a></li>
+    <li><a href="courses.html" class="mobile-menu__link">Курсы</a></li>
+    <li><a href="services.html" class="mobile-menu__link">Услуги</a></li>
+    <li><a href="calculator.html" class="mobile-menu__link">Калькулятор</a></li>
+    <li><a href="articles.html" class="mobile-menu__link">Блог</a></li>
+    <li><a href="about.html" class="mobile-menu__link">О тренере</a></li>
+  </ul>
+</div>
+
+<main>
+  <div class="page-hero">
+    <div class="container">
+      <h1 class="page-hero__title">Статьи о плавании</h1>
+      <p class="page-hero__sub">Техника, тренировки, физиология — всё что нужно знать пловцу</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="articles-grid">
+
+        <article class="article-card" onclick="location.href='article-1.html'" tabindex="0" role="link">
+          <div class="article-card__meta">
+            <span class="article-card__tag">Техника</span>
+            <span class="article-card__read-time">6 мин</span>
+          </div>
+          <h2 class="article-card__title">Как научиться правильно дышать при плавании кролем</h2>
+          <p class="article-card__excerpt">Дыхание — самый сложный элемент кроля для большинства новичков. Неправильная техника дыхания замедляет вас и быстро утомляет. В этой статье разберём основные принципы и упражнения...</p>
+          <span class="article-card__link">Читать →</span>
+        </article>
+
+        <article class="article-card" onclick="location.href='article-2.html'" tabindex="0" role="link">
+          <div class="article-card__meta">
+            <span class="article-card__tag">Техника</span>
+            <span class="article-card__read-time">5 мин</span>
+          </div>
+          <h2 class="article-card__title">5 ошибок при плавании брасом, которые замедляют вас</h2>
+          <p class="article-card__excerpt">Брасс кажется простым стилем плавания, но именно в нём скрыто больше всего типичных ошибок, незаметных самому пловцу. Разберём каждую из них...</p>
+          <span class="article-card__link">Читать →</span>
+        </article>
+
+        <article class="article-card" onclick="location.href='article-3.html'" tabindex="0" role="link">
+          <div class="article-card__meta">
+            <span class="article-card__tag">Тренировки</span>
+            <span class="article-card__read-time">8 мин</span>
+          </div>
+          <h2 class="article-card__title">Как составить тренировочный план по плаванию: руководство для начинающих</h2>
+          <p class="article-card__excerpt">Хаотичные тренировки не дают результата. Правильно составленный план — это основа прогресса в любом виде спорта. Рассказываем, как подойти к этому системно...</p>
+          <span class="article-card__link">Читать →</span>
+        </article>
+
+        <article class="article-card" tabindex="0" role="link">
+          <div class="article-card__meta">
+            <span class="article-card__tag">Физиология</span>
+            <span class="article-card__read-time">7 мин</span>
+          </div>
+          <h2 class="article-card__title">Почему болят плечи после плавания: причины и профилактика</h2>
+          <p class="article-card__excerpt">Боль в плечах — частая жалоба пловцов любого уровня. Разбираем, почему это происходит и как избежать травм при регулярных тренировках...</p>
+          <span class="article-card__link">Читать →</span>
+        </article>
+
+        <article class="article-card" tabindex="0" role="link">
+          <div class="article-card__meta">
+            <span class="article-card__tag">Снаряжение</span>
+            <span class="article-card__read-time">4 мин</span>
+          </div>
+          <h2 class="article-card__title">Что купить начинающему пловцу: необходимый минимум</h2>
+          <p class="article-card__excerpt">Очки, шапочка, доска, колобашка... Разбираем, что действительно нужно новичку, а что лишняя трата денег на старте...</p>
+          <span class="article-card__link">Читать →</span>
+        </article>
+
+        <article class="article-card" tabindex="0" role="link">
+          <div class="article-card__meta">
+            <span class="article-card__tag">Питание</span>
+            <span class="article-card__read-time">5 мин</span>
+          </div>
+          <h2 class="article-card__title">Что есть до и после тренировки по плаванию</h2>
+          <p class="article-card__excerpt">Питание напрямую влияет на результат и восстановление. Рассказываем, как питаться пловцу, чтобы тренироваться эффективнее...</p>
+          <span class="article-card__link">Читать →</span>
+        </article>
+
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div><div class="footer__logo"><a href="../index.html" class="logo"><svg class="logo__icon" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M4 18c1.5-2 3-3 5-3s3.5 1.5 5 3 3.5 3 5 3 3.5-1 5-3" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M4 13c1.5-2 3-3 5-3s3.5 1.5 5 3 3.5 3 5 3 3.5-1 5-3" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".5"/><circle cx="14" cy="7" r="2.5" stroke="currentColor" stroke-width="2"/></svg><span>Молодой</span><em>Тренер</em></a></div><p class="footer__desc">Профессиональное обучение плаванию онлайн.</p></div>
+      <nav><div class="footer__heading">Разделы</div><ul class="footer__list" role="list"><li><a href="../index.html">Главная</a></li><li><a href="courses.html">Курсы</a></li><li><a href="services.html">Услуги</a></li><li><a href="calculator.html">Калькулятор</a></li><li><a href="articles.html">Блог</a></li><li><a href="about.html">О тренере</a></li></ul></nav>
+      <div><div class="footer__heading">Контакты</div><div class="footer__contacts"><div class="footer__contact-item">Telegram: <a href="#">@mldoy_trener</a></div><div class="footer__contact-item">Санкт-Петербург</div></div></div>
+    </div>
+    <div class="footer__bottom">© 2026 МолодойТренер. Все права защищены.</div>
+  </div>
+</footer>
+<script src="../assets/js/script.js"></script>
+</body>
+</html>
