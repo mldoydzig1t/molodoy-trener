@@ -927,40 +927,6 @@ textarea.form-control { resize: vertical; min-height: 100px; }
 }
 .mobile-menu__link:hover { color: var(--clr-cyan); }
 
-/* ===== HERO с фоном-фото ===== */
-.hero--bg {
-  position: relative;
-  background-image: url('../assets/trainer.jpg');
-  background-size: cover;
-  background-position: center top;
-  background-repeat: no-repeat;
-  grid-template-columns: 1fr;   /* убираем двухколоночность */
-  max-width: 100%;
-  padding-inline: 0;
-}
-
-/* тёмное затемнение поверх фото */
-.hero--bg::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    to right,
-    rgba(13, 21, 32, 0.92) 0%,
-    rgba(13, 21, 32, 0.75) 50%,
-    rgba(13, 21, 32, 0.35) 100%
-  );
-  z-index: 0;
-}
-
-/* текст поверх затемнения */
-.hero--bg .hero__content {
-  position: relative;
-  z-index: 1;
-  max-width: 640px;
-  padding: var(--space-20) var(--space-6) var(--space-20) clamp(var(--space-6), 5vw, 8rem);
-}
-
 /* =============================
    RESPONSIVE
    ============================= */
@@ -993,4 +959,39 @@ textarea.form-control { resize: vertical; min-height: 100px; }
 @media (max-width: 480px) {
   .hero__buttons { flex-direction: column; }
   .stats-bar__grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* ===== HERO с фоновым фото ===== */
+.hero--bg {
+  display: block;
+  position: relative;
+  min-height: calc(100vh - 72px);
+  background-image: url('../trainer.jpg');
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* затемнение: слева непрозрачно, справа светлее */
+.hero--bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(13, 21, 32, 0.93) 0%,
+    rgba(13, 21, 32, 0.78) 45%,
+    rgba(13, 21, 32, 0.40) 100%
+  );
+  z-index: 0;
+}
+
+/* контент поверх затемнения */
+.hero--bg .hero__content {
+  position: relative;
+  z-index: 1;
+  max-width: 640px;
+  padding: clamp(4rem, 10vw, 8rem) clamp(1.5rem, 5vw, 8rem);
 }
